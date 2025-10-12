@@ -11,22 +11,21 @@ body {
 .bg-form {
     position: absolute;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: 100%;   
     z-index: -1;
-   
-    filter: brightness(0.5);
+    object-fit:cover;
+    
+    filter: brightness(0,2);
 }
 .wrapper {
     width: 529px;
-    height: 683px;
-    padding: 40px;
-    gap: 37px;
+    height: 563px;
+    gap: 1px;
     background: #b51b1b;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+   
 
 }
 
@@ -34,23 +33,27 @@ body {
 .logo {
     width: 183px;
     height: 44px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 30px;
+  
+    margin-bottom: 1;
 }
 
 .title {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom:1px;
     color: white;
 }
+.input-box {
+    width: 449px;
+    margin-bottom: 20px;
+    padding: 0 40px;
+
+}
  .input-box .input-field {
-    width: 100%;
-    height: 60px;
+    width: 80%;
+    height: 40px;
     font-size: 17px;
     padding: 0 15px;   
-    margin-bottom: 15px;
+    margin-bottom: 1px;
     border-radius: 60px;
  }
 
@@ -67,8 +70,9 @@ body {
 .input-box i {
     position: absolute;
     right: 20px;
-    top: 55%;
-    transform: translateY(-50%);
+    left: 75%;
+    top: 50%;
+    transform: translateY(20%);
     font-size: 20px;
     cursor: pointer;
     color: #666;
@@ -78,7 +82,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 20px;
+    margin-bottom: 8px;
     color: white;
 }
 
@@ -86,9 +90,7 @@ body {
     color: white;
     text-decoration: none;
 }
-.register-forgot a:hover {
-    text-decoration: underline;
-}
+
 .register-forgot p {
     font-size: 14px;
 }
@@ -116,7 +118,7 @@ body {
     font-weight: 600;
     color: #b51b1b;
     cursor: pointer;
-    margin-bottom: 20px;
+    margin-bottom: 1px;
     transition: all 0.3s ease;
 }
 
