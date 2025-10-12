@@ -4,11 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
     <link rel="stylesheet" href="./CSS/form-login.css">
 </head>
 <body>
-  <div class="wrapper">
-    <form action="">
+     <img src="./image/bg-form.jpg" alt="bg-form" class="bg-form">
+  <div class="wrapper" action="">
+   
        <div class="logo">
         <img src="image/logo-chill.png" alt="logo">
        </div>
@@ -16,8 +18,6 @@
         <h2>Masuk</h2>
         <p>Selamat datang kembali</p>
        </span>
-        
-       
         <div class="input-box">
             <p>Username</p>
             <input type="text" class="input-field" placeholder="Username" required>
@@ -25,14 +25,18 @@
         <div class="input-box">
             <p>Kata Sandi</p>
             <input type="password" class="input-field" placeholder="Password" required>
+            <i class="ri-eye-off-line"></i>
         </div>
         <div class="register-forgot">
-            <a href="#">Forgot Password?</a>
+           
              <p>Don't have an account? <a href="#" class="register-link">Register</a></p>
+                <a href="#" class="forgot-link">Lupa kata sandi?</a>
         </div>
-        <button type="submit" class="btn">Masuk</button>
-        <p>Atau</p>
-    </form>
+         <div class="btn-login">
+            <button type="submit" class="btn">Masuk</button>
+             <p>Atau</p>
+             <button type="button" class="btn"><i class="ri-google-fill"></i>Masuk dengan Google</button>
+        </div>
     </div>
 </body>
 </html>
