@@ -10,53 +10,75 @@ body {
 }
 .bg-form {
     position: absolute;
-    width: 100%;
-    height: 100%;   
+    width: 1440px;
+    height: 1024px;   
     z-index: -1;
     object-fit:cover;
-    
     filter: brightness(0,2);
 }
 .wrapper {
     width: 529px;
-    height: 563px;
-    gap: 1px;
-    background: #b51b1b;
+    height: 663px;;
+    background: #181A1CD6;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
     align-items: center;
+    flex-direction: column;
    
 
 }
 
 
 .logo {
-    width: 183px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+.logo-vector {
+    width: 50px;
     height: 44px;
-  
-    margin-bottom: 1;
+}
+.logo-text {
+    width: 109x;
+    height: 44px;
 }
 
 .title {
     text-align: center;
-    margin-bottom:1px;
+    margin: 16px;
     color: white;
 }
+.title h3 {
+    font-size: 32px;
+    font-weight: 700;
+    font-style: bold;
+    margin-bottom: 8px;
+}
+.title p {
+    font-size: 16px;
+    font-weight: 400;
+    font-style:"regular";
+}
 .input-box {
-    width: 449px;
     margin-bottom: 20px;
     padding: 0 40px;
-
 }
  .input-box .input-field {
-    width: 80%;
-    height: 40px;
+    width: 449px;
+    height: 50px;
+    background: #E7E3FC3B;
     font-size: 17px;
     padding: 0 15px;   
     margin-bottom: 1px;
     border-radius: 60px;
  }
-
+.input-box .input-field::placeholder {
+    color: #C1C2C4;
+    font-weight: 500;
+}
 .input-box p {
     margin-bottom: 8px;
     color: white;
@@ -69,10 +91,8 @@ body {
 
 .input-box i {
     position: absolute;
-    right: 20px;
-    left: 75%;
-    top: 50%;
-    transform: translateY(20%);
+    left: 480px;
+    bottom: 54px;
     font-size: 20px;
     cursor: pointer;
     color: #666;
@@ -82,44 +102,124 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 8px;
+    font-weight: 400;
+    margin-top: 16px;
     color: white;
 }
-
+.register-forgot{
+    font-weight: 400;
+}
 .register-forgot a {
     color: white;
     text-decoration: none;
+    font-size: 16px;
+    font-style: "regular";
+    margin: 0;
+    transition: all 0.3s ease;
 }
 
 .register-forgot p {
-    font-size: 14px;
+    font-size: 16px;
+    font-style: "regular";
+    
 }
 .register-link, .forgot-link {
     font-weight: 500;
 }
 
 .btn-login {
-    margin-top: 10px;
+    gap: 0,5rem;
 }
 .btn-login p {
     text-align: center;
-    margin-bottom: 20px;
-    color: white;
+    margin: 8px;;
+    color: #9D9EA1;
     font-weight: 500;
     font-size: 14px;
 }
 
-.btn {
-    width: 100%;
-    height: 60px;
-    background: #fff;
+.btn-masuk {
+    width: 449px;
+    height: 50px;
+    background: #3D4142;
     border-radius: 60px;
     font-size: 20px;
     font-weight: 600;
-    color: #b51b1b;
+    color: #FFFFFF;
     cursor: pointer;
-    margin-bottom: 1px;
+    margin-bottom: 2px;
     transition: all 0.3s ease;
+}
+.btn-google {
+    width: 449px;
+    height: 47px;
+    background: #E7E3FC3B;
+    border-radius: 24px;
+    font-size: 16px;
+    font-style: semi-bold;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+@media only screen and (max-width: 600px) {
+   .bg-form {
+        width: 360px;
+        height:709px;
+   }
+    .wrapper {
+          width: 306px;
+          height: 500px;
+    }
+    
+    .logo-vector {
+        width: 28.88px;
+        height: 24px;;
+    }
+    .logo-text {
+        width: 62.97px;
+        height: 24px;
+    }
+    .title h3 {
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+    .title p {
+        font-size: 12px;
+    }
+    .input-box .input-field {
+        width: 260px;
+        height: 28px;
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+    .input-box i {
+        left: 300px;
+        bottom: 48px;
+        font-size: 16px;
+    }
+    .input-box p {
+        font-size: 12px;
+        margin-bottom: 4px;
+    }
+    .register-forgot a{
+        font-size: 10px;
+    }
+    .register-forgot p {
+        font-size: 10px;
+    }
+    .btn-masuk {
+        width: 258px;
+        height: 30.17px;
+        font-size: 14px;
+    }
+    .btn-google {
+        width: 258px;
+        height: 27.15px;
+        font-size: 12px;
+    }
+    
 }
 
 
