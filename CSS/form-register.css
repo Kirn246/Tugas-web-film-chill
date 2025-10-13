@@ -1,1 +1,263 @@
 @import url("./global.css");
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.bg-form {
+    position: absolute;
+    width: 1440px;
+    height: 1024px;   
+    z-index: -1;
+    object-fit:cover;
+    filter: brightness(0,2);
+}
+
+.wrapper {
+    width: 529px;
+    height: 778px;;
+    background: #181A1CD6;
+}
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+.logo-vector {
+    width: 50px;
+    height: 44px;
+}
+.logo-text {
+    width: 109x;
+    height: 44px;
+}
+
+.title {
+    text-align: center;
+    margin: 16px;
+    color: white;
+}
+.title h3 {
+    font-size: 32px;
+    font-weight: 700;
+    font-style: bold;
+    margin-bottom: 8px;
+}
+.title p {
+    font-size: 16px;
+    font-weight: 400;
+    font-style:"regular";
+}
+.input-box {
+    margin-bottom: 20px;
+    padding: 0 40px;
+}
+ .input-box .input-field {
+    width: 449px;
+    height: 50px;
+    background: #E7E3FC3B;
+    font-size: 17px;
+    padding: 0 15px;   
+    margin-bottom: 12px;
+    border-radius: 60px;
+ }
+.input-box .input-field::placeholder {
+    color: #C1C2C4;
+    font-weight: 500;
+}
+.input-box p {
+    margin-bottom: 8px;
+    color: white;
+    font-weight: 500;
+}
+
+.input-box {
+    position: relative;
+}
+
+.input-box i {
+    position: absolute;
+    left: 480px;
+    bottom: 27px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+}
+.input-box-confirm .input-field-confirm {
+    width: 449px;
+    height: 50px;
+    background: #E7E3FC3B;
+    font-size: 17px;
+    padding: 0 15px;   
+    margin-bottom: 12px;
+    border-radius: 60px;
+}
+.input-box-confirm .input-field-confirm::placeholder {
+    color: #C1C2C4;
+    font-weight: 500;
+}
+.input-box-confirm p {
+    margin-bottom: 8px;
+    color: white;
+    font-weight: 500;
+}
+
+.input-box-confirm {
+    position: relative;
+}
+
+.input-box-confirm i {
+    position: absolute;
+    left: 440px;
+    bottom: 53px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+}
+.login {
+    font-weight: 400;
+    margin-top: 16px;
+    color: white;
+}
+.login a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-style: "regular";
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.login p {
+    font-size: 16px;
+    font-style: "regular";
+    color: #C1C2C4;
+    
+}
+.login, .forgot-link {
+    font-weight: 500;
+}
+
+.btn {
+    margin-top: 2rem;
+    gap: 0,5rem;;
+}
+.btn p {
+    text-align: center;
+    margin: 8px;;
+    color: #9D9EA1;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.btn-register {
+    width: 449px;
+    height: 50px;
+    background: #3D4142;
+    border-radius: 60px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    margin-bottom: 4px;
+    transition: all 0.3s ease;
+}
+.btn-google {
+    width: 449px;
+    height: 47px;
+    background: #E7E3FC3B;
+    border-radius: 24px;
+    font-size: 16px;
+    font-style: semi-bold;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-google i {
+    margin-right: 8px;
+}
+@media only screen and (max-width: 600px) {
+   .bg-form {
+        width: 360px;
+        height:709px;
+   }
+    .wrapper {
+          width: 306px;
+          height: 500px;
+    }
+    
+    .logo-vector {
+        width: 28.88px;
+        height: 24px;;
+    }
+    .logo-text {
+        width: 62.97px;
+        height: 24px;
+    }
+    .title h3 {
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+    .title p {
+        font-size: 12px;
+    }
+    .input-box .input-field {
+        width: 260px;
+        height: 28px;
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+    .input-box i {
+        font-size: 11px;
+        left: 310px;
+        bottom: 18px;
+    }
+    .input-box-confirm .input-field-confirm {
+        width: 260px;
+        height: 28px;
+        font-size: 9.24px;
+        margin-bottom: 8px;
+    }
+    .input-box-confirm {
+        margin-bottom: 0;
+    }
+
+    .input-box-confirm i {
+        font-size: 11px;
+        left: 270px;
+        bottom:33px;
+    }
+    .input-box-confirm p {
+        font-size: 12px;
+        margin-bottom: 4px;
+    }
+    .login a{
+        font-size: 10px;
+    }
+    .login p {
+        font-size: 10px;
+    }
+    
+    .btn-register {
+        width: 258px;
+        height: 30.17px;
+        font-size: 14px;
+    }
+    .btn-google {
+        width: 258px;
+        height: 27.15px;
+        font-size: 12px;
+    }
+    
+}

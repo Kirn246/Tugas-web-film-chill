@@ -4,9 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
     <link rel="stylesheet" href="./CSS/form-register.css">
 </head>
 <body>
-    <div class="wrapper"></div>
+<img src="./image/bg-form-register.jpg" alt="bg-form" class="bg-form">
+    <div class="wrapper">
+        <form action="" class="center">
+            <div class="logo">
+                <img src="image/Vector.png" alt="logo" class="logo-vector">
+                <img src="image/CHILL.png" alt="logo-text" class="logo-text">
+            </div>
+            <span class="title">
+                <h3>Daftar</h3>
+                <p>Selamat datang!</p>
+            </span>
+            <div class="input-box">
+                <p>Username</p>
+                <input type="text" class="input-field" placeholder="Username" required>
+            </div>
+            <div class="input-box">
+                <p>Kata Sandi</p>
+                <input type="password" class="input-field" placeholder="Email" required>
+                <i class="ri-eye-off-line"></i>
+            </div>
+            <div class="input-box-confirm">
+                <p>Konfirmasi Kata Sandi</p>
+                <input type="password" class="input-field-confirm" placeholder="Password" required>
+                <i class="ri-eye-off-line"></i>
+                <span class="login">
+                    <p>Sudah punya akun? <a href="form-login.html">Masuk</a></p>
+                </span>
+            </div>
+                <div class="btn">
+                    <button type="submit" class="btn-register">Daftar</button>
+                    <p>Atau</p>
+                    <button type="button" class="btn-google"><i class="ri-google-line"></i>Daftar dengan Google</button>
+                </div>
+            </div>
+        </form>
+    </div>
 </body>
 </html>

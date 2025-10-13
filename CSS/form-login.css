@@ -5,8 +5,6 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-   
-    
 }
 .bg-form {
     position: absolute;
@@ -19,13 +17,13 @@ body {
 .wrapper {
     width: 529px;
     height: 663px;;
-    background: #181A1CD6;
+    background: #181A1CD6;  
+}
+.center {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-   
-
 }
 
 
@@ -104,7 +102,6 @@ body {
     align-items: center;
     font-weight: 400;
     margin-top: 16px;
-    color: white;
 }
 .register-forgot{
     font-weight: 400;
@@ -119,6 +116,7 @@ body {
 }
 
 .register-forgot p {
+    color: #C1C2C4;
     font-size: 16px;
     font-style: "regular";
     
@@ -127,10 +125,10 @@ body {
     font-weight: 500;
 }
 
-.btn-login {
+.btn {
     gap: 0,5rem;
 }
-.btn-login p {
+.btn p {
     text-align: center;
     margin: 8px;;
     color: #9D9EA1;
@@ -138,7 +136,7 @@ body {
     font-size: 14px;
 }
 
-.btn-masuk {
+.btn-login {
     width: 449px;
     height: 50px;
     background: #3D4142;
@@ -162,7 +160,9 @@ body {
     cursor: pointer;
     transition: all 0.3s ease;
 }
-
+.btn-google i {
+    margin-right: 8px;
+}
 @media only screen and (max-width: 600px) {
    .bg-form {
         width: 360px;
@@ -209,7 +209,7 @@ body {
     .register-forgot p {
         font-size: 10px;
     }
-    .btn-masuk {
+    .btn-login {
         width: 258px;
         height: 30.17px;
         font-size: 14px;
