@@ -1,10 +1,43 @@
 @import url("./global.css");
+body {
+    background-color: black;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin: 10px;
+    padding: 10px;
+
+}
+header nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: "regular";
+}
+.hero img{
+    position: absolute;
+    width: 1440px;
+    height: 587px;
+    object-fit: cover;
+
+    filter: brightness(0.8);
+}
 .footer {
 display: flex;
 justify-content: space-between;
 align-items: start;
 text-align: start;
-padding-right: 20px;
+padding-right: 20px; 
 }
 
 .footer h5{

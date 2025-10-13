@@ -6,6 +6,7 @@ body {
     align-items: center;
     height: 100vh;
 }
+
 .bg-form {
     position: absolute;
     width: 1440px;
@@ -14,18 +15,19 @@ body {
     object-fit:cover;
     filter: brightness(0,2);
 }
+
 .wrapper {
     width: 529px;
     height: 663px;;
     background: #181A1CD6;  
 }
+
 .center {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
 }
-
 
 .logo {
     display: flex;
