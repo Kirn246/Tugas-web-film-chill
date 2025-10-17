@@ -131,6 +131,51 @@ header nav ul li a {
 .sound-disable:hover{
     cursor: pointer;
 }
+.continue-watching {
+    margin: 20px 40px;
+    color: white;
+}
+.scrool{
+    position: absolute;
+    display: flex;
+    align-items: center;
+}
+.left{
+    margin-right: 10px;
+}
+.right{
+font-size: large;
+}
+.container-continue-watching {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding-bottom: 10px; /* Optional: adds some space below the cards */
+    margin-bottom: 20px;
+}
+.card-continue-watching {
+    width: 302px; /* Adjust the width as needed */
+    height: 162px; /* Adjust the height as needed */
+    border-radius: 8px;
+    margin-left: 20px;
+    object-fit: cover; /* Ensures the image covers the entire card without distortion */
+    cursor: pointer; /* Changes cursor to pointer on hover */
+    transition: transform 0.3s ease; /* Smooth transition for hover effect */
+}
+.card-continue-watching img{
+    position: relative;
+}
+.card-continue-watching:hover {
+    transform: scale(1.05); /* Slightly enlarges the card on hover */
+}
+.text-card {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
 .footer {
 display: flex;
 justify-content: space-between;
