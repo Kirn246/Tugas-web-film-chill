@@ -135,29 +135,48 @@ header nav ul li a {
     margin: 20px 40px;
     color: white;
 }
-.scrool{
-    position: absolute;
-    display: flex;
-    align-items: center;
-}
-.left{
-    margin-right: 10px;
-}
-.right{
-font-size: large;
-}
 .container-continue-watching {
-    display: flex;
-    justify-content: center;
-    gap: 16px;
-    padding-bottom: 10px; /* Optional: adds some space below the cards */
-    margin-bottom: 20px;
+    width: 100%;
+    overflow-x: auto;
+    margin: 3em auto;
+    display: flex;;
+    gap: 1em;
+    scroll-behavior: smooth;
+    position-anchor: container-continue-watching;
+     /* Enables horizontal scrolling if needed */
+}
+.container-continue-watching::-webkit-scrollbar {
+    display: none;
+}
+.container-continue-watching::scroll-button(:right), .container-continue-watching::scroll-button(:left){
+    content: '→';
+    border: none;
+    background-color: rgb(236, 31, 31);
+    font-size: 3rem;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --container-continue-watching;
+    position-area: right center;
+}
+.container-continue-watching::scroll-button(:left) {
+    content: '←';
+    position-area: left center;
+}
+.container-continue-watching::scroll-button(:right):disabled, .container-continue-watching::scroll-button(:left):disabled{
+   opacity: 0.5;
+   cursor: auto;
 }
 .card-continue-watching {
+    flex: 0 0 20em;
     width: 302px; /* Adjust the width as needed */
     height: 162px; /* Adjust the height as needed */
     border-radius: 8px;
-    margin-left: 20px;
+    align-content: center;
     object-fit: cover; /* Ensures the image covers the entire card without distortion */
     cursor: pointer; /* Changes cursor to pointer on hover */
     transition: transform 0.3s ease; /* Smooth transition for hover effect */
