@@ -1,6 +1,6 @@
 @import url("./global.css");
 body {
-    background-color: rgb(22, 130, 81);
+    background-color: #3A3F41;
 }
 
 header nav {
@@ -118,7 +118,7 @@ header nav ul li a {
 .sound-disable{
     width: 52px;
     height: 45px;
-   filter: brightness(1);
+    filter: brightness(1);
     border-radius: 24px;
     background-color: #22282A;
     color: white;
@@ -131,19 +131,15 @@ header nav ul li a {
 .sound-disable:hover{
     cursor: pointer;
 }
-.continue-watching {
-    margin: 20px 40px;
-    color: white;
-}
+
 .container-continue-watching {
     width: 100%;
     overflow-x: auto;
     margin: 3em auto;
-    display: flex;;
+    display: flex;
     gap: 1em;
     scroll-behavior: smooth;
     position-anchor: container-continue-watching;
-     /* Enables horizontal scrolling if needed */
 }
 .container-continue-watching::-webkit-scrollbar {
     display: none;
@@ -172,20 +168,17 @@ header nav ul li a {
    cursor: auto;
 }
 .card-continue-watching {
-    flex: 0 0 20em;
-    width: 302px; /* Adjust the width as needed */
-    height: 162px; /* Adjust the height as needed */
+    flex: 0 0 0em;
+    width: 302px; 
+    height: 162px; 
     border-radius: 8px;
     align-content: center;
-    object-fit: cover; /* Ensures the image covers the entire card without distortion */
-    cursor: pointer; /* Changes cursor to pointer on hover */
-    transition: transform 0.3s ease; /* Smooth transition for hover effect */
+    object-fit: cover;
+    transition: transform 0.3s ease; 
 }
-.card-continue-watching img{
-    position: relative;
-}
+
 .card-continue-watching:hover {
-    transform: scale(1.05); /* Slightly enlarges the card on hover */
+    transform: scale(1.05);
 }
 .text-card {
     position: absolute;
@@ -196,11 +189,11 @@ header nav ul li a {
     font-weight: 500;
 }
 .footer {
-display: flex;
-justify-content: space-between;
-align-items: start;
-text-align: start;
-padding-right: 20px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    text-align: start;
+    padding-right: 20px; 
 }
 
 .footer h5{
