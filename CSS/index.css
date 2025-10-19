@@ -149,7 +149,7 @@ header nav ul li a {
     border: none;
     background-color: rgb(236, 31, 31);
     font-size: 3rem;
-    color: white;
+    color: rgb(214, 23, 189);
     width: 50px;
     height: 50px;
     border-radius: 50%;
@@ -168,27 +168,79 @@ header nav ul li a {
    cursor: auto;
 }
 .card-continue-watching {
-    flex: 0 0 0em;
+    flex: 0 0 10em;
     width: 302px; 
     height: 162px; 
     border-radius: 8px;
     align-content: center;
+    
+    
+   
+}
+.card-landsape {
+    position: relative;
+    border-radius: 8px;
     object-fit: cover;
-    transition: transform 0.3s ease; 
 }
 
-.card-continue-watching:hover {
-    transform: scale(1.05);
-}
-.text-card {
+
+.text-card{
     position: absolute;
     display: flex;
     justify-content: space-between;
+    color: white;
+    left: 50%;
+    top:50%;
+    transform: translate(50%, 50%);
     margin-top: 8px;
     font-size: 16px;
     font-weight: 500;
 }
-.footer {
+.container-top-rating-film {
+    width: 100%;
+    overflow-x: auto;
+    margin: 3em auto;
+    display: flex;
+    gap: 1em;
+    scroll-behavior: smooth;
+    position-anchor: container-top-rating-film;
+}
+.container-top-rating-film::-webkit-scrollbar {
+    display: none;
+}
+.container-top-rating-film::scroll-button(:right), .container-top-rating-film::scroll-button(:left){
+    content: '→';
+    border: none;
+    background-color: rgb(236, 31, 31);
+    font-size: 3rem;
+    color: rgb(214, 23, 189);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --container-top-rating-film;
+    position-area: right center;
+}
+.container-top-rating-film::scroll-button(:left) {
+    content: '←';
+    position-area: left center;
+}
+.container-top-rating-film::scroll-button(:right):disabled, .container-top-rating-film::scroll-button(:left):disabled{
+   opacity: 0.5;
+   cursor: auto;
+}
+.card-vertical {
+    flex: 0 0 0em;
+    width: 182px; 
+    height: 268px; 
+    border-radius: 8px;
+    align-content: center;
+    object-fit: cover;
+}
+
+/* .footer {
     display: flex;
     justify-content: space-between;
     align-items: start;
@@ -202,4 +254,4 @@ header nav ul li a {
 .footer p {
 font-size: 14px;
 margin-bottom: 8px;
-}
+} */
