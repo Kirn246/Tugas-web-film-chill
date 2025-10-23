@@ -132,113 +132,91 @@ header nav ul li a {
     cursor: pointer;
 }
 
-.container-continue-watching {
-    width: 100%;
-    overflow-x: auto;
-    margin: 3em auto;
-    display: flex;
-    gap: 1em;
-    scroll-behavior: smooth;
-    position-anchor: container-continue-watching;
-}
-.container-continue-watching::-webkit-scrollbar {
-    display: none;
-}
-.container-continue-watching::scroll-button(:right), .container-continue-watching::scroll-button(:left){
-    content: '→';
-    border: none;
-    background-color: rgb(236, 31, 31);
-    font-size: 3rem;
-    color: rgb(214, 23, 189);
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    padding-bottom: .1em;
-    cursor: pointer;
-    position: fixed;
-    position-anchor: --container-continue-watching;
-    position-area: right center;
-}
-.container-continue-watching::scroll-button(:left) {
-    content: '←';
-    position-area: left center;
-}
-.container-continue-watching::scroll-button(:right):disabled, .container-continue-watching::scroll-button(:left):disabled{
-   opacity: 0.5;
-   cursor: auto;
-}
-.card-continue-watching {
-    flex: 0 0 10em;
-    width: 302px; 
-    height: 162px; 
-    border-radius: 8px;
-    align-content: center;
-    
-    
-   
-}
-.card-landsape {
-    position: relative;
-    border-radius: 8px;
-    object-fit: cover;
-}
+.carousel-container {
+     position: relative;
+      width: 100%;
+       max-width: 1280px;
+        overflow: hidden;
+       left: 20px;
+         border-radius: 12px;
+          box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+           background: #000;
+         }
+		.carousel-track { 
+            display: flex;
+            transition: transform 0.5s cubic-bezier(.2,.9,.2,1);
+         }
+		.carousel-slide { 
+            min-width: 302px;
+             position: relative;
+             }
+		.carousel-slide img {
+             width: 302px;
+              height: 200px;
+               object-fit: cover;
+                display: block;
+             }
+		.overlay {
+             position: absolute;
+              left: 0;
+               right: 0;
+                bottom: 0;
+                 padding: 12px;
+                  background: linear-gradient(180deg,transparent,rgba(0,0,0,0.7));
+                   color: #fff;
+                 }
+		.overlay h3 {
+             margin: 0 0 6px;
+              font-size: 18px;
+             }
+		.overlay p {
+             margin: 0;
+              font-size: 13px;
+             }
+		.carousel-btn {
+             position: absolute;
+             top: 50%;
+             transform: translateY(-50%);
+             width: 38px;
+             height: 38px;
+             border-radius: 50%;
+             background: rgba(255,255,255,0.15);
+             color: #fff;
+             border: none;
+             font-size: 22px;
+             cursor: pointer;
+             z-index: 2;
+             display: flex;
+             align-items: center;
+             justify-content: center;
+             transition: background 0.2s, opacity 0.2s;
+            }
+		.carousel-btn[disabled] { opacity: 0.4; cursor: not-allowed; background: rgba(255,255,255,0.08); }
+		.carousel-btn.left { 
+            left: 4px;
+         }
+		.carousel-btn.right { 
+            right: 4px;
+         }
+		.carousel-dots {
+             position: absolute;
+             left: 50%;
+             transform: translateX(-50%);
+             bottom: 8px; 
+             display: flex;
+             gap: 8px;
+             z-index: 2;
+                 }
+		.carousel-dot {
+             width: 8px;
+             height: 8px;
+             border-radius: 50%;
+             background: rgba(255,255,255,0.3);
+             cursor: pointer;
+             border: none;
+            }
+		.carousel-dot.active { background: #fff; }
 
-
-.text-card{
-    position: absolute;
-    display: flex;
-    justify-content: space-between;
-    color: white;
-    left: 50%;
-    top:50%;
-    transform: translate(50%, 50%);
-    margin-top: 8px;
-    font-size: 16px;
-    font-weight: 500;
-}
-.container-top-rating-film {
-    width: 100%;
-    overflow-x: auto;
-    margin: 3em auto;
-    display: flex;
-    gap: 1em;
-    scroll-behavior: smooth;
-    position-anchor: container-top-rating-film;
-}
-.container-top-rating-film::-webkit-scrollbar {
-    display: none;
-}
-.container-top-rating-film::scroll-button(:right), .container-top-rating-film::scroll-button(:left){
-    content: '→';
-    border: none;
-    background-color: rgb(236, 31, 31);
-    font-size: 3rem;
-    color: rgb(214, 23, 189);
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    padding-bottom: .1em;
-    cursor: pointer;
-    position: fixed;
-    position-anchor: --container-top-rating-film;
-    position-area: right center;
-}
-.container-top-rating-film::scroll-button(:left) {
-    content: '←';
-    position-area: left center;
-}
-.container-top-rating-film::scroll-button(:right):disabled, .container-top-rating-film::scroll-button(:left):disabled{
-   opacity: 0.5;
-   cursor: auto;
-}
-.card-vertical {
-    flex: 0 0 0em;
-    width: 182px; 
-    height: 268px; 
-    border-radius: 8px;
-    align-content: center;
-    object-fit: cover;
-}
 
 /* .footer {
     display: flex;
