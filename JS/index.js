@@ -1,11 +1,11 @@
 const track = document.getElementById('carouselTrack');
 		const slides = Array.from(track.children);
-		const prevBtn = document.getElementById('carouselPrev');
-		const nextBtn = document.getElementById('carouselNext');
+		const prevBtnWatch = document.getElementById('carouselPrev');
+		const nextBtnWatch = document.getElementById('carouselNext');
 		const dotsWrap = document.getElementById('carouselDots');
 		const visibleSlides = 4;
-		let index = 0;
-		const maxIndex = slides.length - visibleSlides;
+		let indexWatch = 0;
+		const maxIndexWatch = slides.length - visibleSlides;
 
 		// Create dots
 		for (let i = 0; i <= maxIndex; i++) {
@@ -20,15 +20,15 @@ const track = document.getElementById('carouselTrack');
 		function update() {
 			track.style.transform = `translateX(-${index * 302}px)`;
 			dots.forEach((d, i) => d.classList.toggle('active', i === index));
-			prevBtn.disabled = index === 0;
-			nextBtn.disabled = index === maxIndex;
+			prevBtnWatch.disabled = index === 0;
+			nextBtnnWatch.disabled = index === maxIndexWatch;
 		}
 		function goTo(i) { index = i; update(); }
-		function nextSlide() { if (index < maxIndex) { index++; update(); } }
-		function prevSlide() { if (index > 0) { index--; update(); } }
+		function nextSlide() { if (index < maxIndexnWatch) { indexnWatch++; update(); } }
+		function prevSlide() { if (index > 0) { indexnWatch--; update(); } }
 
-		nextBtn.addEventListener('click', nextSlide);
-		prevBtn.addEventListener('click', prevSlide);
+		nextBtnnWatch.addEventListener('click', nextSlide);
+		prevBtnnWatch.addEventListener('click', prevSlide);
 
 		// Keyboard navigation
 		document.addEventListener('keydown', e => {
@@ -46,3 +46,36 @@ const track = document.getElementById('carouselTrack');
 		});
 
 		update();
+
+		const trackEl = document.getElementById('track');
+    const items = Array.from(trackEl.children);
+    const prevBtn = document.getElementById('prevMovie1');
+    const nextBtn = document.getElementById('nextMvie1');
+    const itemW = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--item-w')) || 234;
+    const visible = 5; // number of items visible per view
+    const maxIndex = Math.max(0, items.length - visible);
+    let indexMovie = 0;
+
+    function update(){
+      trackEl.style.transform = `translateX(-${index * itemW}px)`;
+
+      prevBtn.disabled = index===0;
+      nextBtn.disabled = index===maxIndex;
+    }
+    function goTo(i){ if(i<0) i=0; if(i>maxIndex) i=maxIndex; index=i; update(); }
+    function next(){ if(index<maxIndex){ index++; update(); } }
+    function prev(){ if(index>0){ index--; update(); } }
+
+    nextBtn.addEventListener('click', next);
+    prevBtn.addEventListener('click', prev);
+
+    // keyboard
+    document.addEventListener('keydown', e=>{ if(e.key==='ArrowRight') next(); if(e.key==='ArrowLeft') prev(); });
+
+    // touch support
+    let sx=0;
+    trackEl.addEventListener('touchstart', e=> sx = e.touches[0].clientX);
+    trackEl.addEventListener('touchend', e=>{ const dx = e.changedTouches[0].clientX - sx; if(dx<-50) next(); if(dx>50) prev(); });
+
+    // init
+    update();

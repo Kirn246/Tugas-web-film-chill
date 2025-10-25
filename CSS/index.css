@@ -156,6 +156,10 @@ header nav ul li a {
                object-fit: cover;
                 display: block;
              }
+             .carousel-slide .overlay{
+                display: flex;
+                justify-content: space-between;
+             }
 		.overlay {
              position: absolute;
               left: 0;
@@ -168,10 +172,14 @@ header nav ul li a {
 		.overlay h3 {
              margin: 0 0 6px;
               font-size: 18px;
+              font-weight: 700;
+              font-style: bold;
              }
 		.overlay p {
              margin: 0;
-              font-size: 13px;
+              font-size: 14px;
+                font-weight: 400;
+                font-style: regular;
              }
 		.carousel-btn {
              position: absolute;
@@ -216,7 +224,79 @@ header nav ul li a {
              border: none;
             }
 		.carousel-dot.active { background: #fff; }
+ :root{--item-w:234px;--item-h:365px}
+    *{box-sizing:border-box}
+.carousel-wrap{
+    left: 75px;
+    width:100%;
+    max-width:calc(var(--item-w) * 5);
+    position:relative
+  ;
+}
+    .carousel-container-movie{
+        overflow:hidden;
+        border-radius:10px;
+        background:#000;
+        box-shadow:0 10px 30px rgba(0,0,0,.6)
+        
+    }
+    .track{
+        display:flex;
+        transition:transform .45s cubic-bezier(.2,.9,.2,1)
+    }
+    .item{
+        min-width:var(--item-w);
+        height:var(--item-h);
+        position:relative;
+        flex:0 0 var(--item-w)
+    }
+    .item img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        display:block
+    }
 
+    .btn{
+        position:absolute;
+        top:50%;
+        transform:translateY(-50%);
+        width:44px;
+        height:44px;
+        border-radius:50%;
+        display:grid;
+        place-items:center;
+        background:rgba(255,255,255,.12);
+        color:#fff;
+        border:0;
+        cursor:pointer;
+        z-index:4;
+        font-size:22px
+    }
+    .btn:hover{
+        background:rgba(255,255,255,.18)
+    }
+    .btn[disabled]{opacity:.4;cursor:not-allowed;background:rgba(255,255,255,.06)}
+    .prev{left:8px}
+    .next{right:8px}
+
+    .dots{
+        position:absolute;
+        left:50%;
+        transform:translateX(-50%);
+        bottom:10px;
+        display:flex;
+        gap:8px;
+        z-index:4
+    }
+    .dot{
+        width:9px;
+        height:9px;
+        border-radius:50%;
+        background:rgba(255,255,255,.28);
+        cursor:pointer
+    }
+    .dot.active{background:#fff}
 
 /* .footer {
     display: flex;
