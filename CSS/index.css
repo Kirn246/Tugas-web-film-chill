@@ -1,12 +1,15 @@
 @import url("./global.css");
 body {
-    background-color: #3A3F41;
+    background-color: #2F3334;
 }
 
 header nav {
     display: flex;
     justify-content: space-between;
     align-items: center; 
+    background-color: #181A1C;
+    width:100%;
+    height: 94px;
     margin: 10px;
     padding: 10px;
 
@@ -172,20 +175,57 @@ header nav ul li a {
 
 		/* Specific sizes for the overlay carousel */
 		.carousel.overlay{--slide-width:302px;--slide-height:162px}
-
-
-/* .footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: start;
-    text-align: start;
-    padding-right: 20px; 
-}
-
-.footer h5{
-    margin-bottom: 8px;
-}
-.footer p {
-font-size: 14px;
-margin-bottom: 8px;
-} */
+          .footer-content{
+        background-color: #111;
+        color: #fff;
+        padding: 40px 20px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .content-footer{
+        flex: 1 1 200px;
+        justify-content: center;
+        align-items: center;
+        margin: 20px;
+      }
+      
+      .footer-image{
+        width: 50px;
+        height: 44px;
+        margin-bottom: 10px;
+      }
+       .footer-image2{
+        width: 109px;
+        height: 44px;
+        margin-bottom: 10px;
+      }
+      .footer-text{
+        display: block;
+        margin-top: 10px;
+        font-size: 14px;
+        color: #aaa;
+      }
+      h4{
+        margin-bottom: 15px;
+        font-size: 18px;
+        border-bottom: 2px solid #444;
+        padding-bottom: 5px;
+      }
+      [genre-list]{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+      }
+        [help-list]{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 100px;
+        }
+      a{
+        color: #ccc;
+        text-decoration: none;
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      a:hover{
+        color: #fff;
+      }
