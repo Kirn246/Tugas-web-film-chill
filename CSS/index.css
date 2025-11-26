@@ -1,6 +1,8 @@
 @import url("./global.css");
 body {
     background-color: #2F3334;
+    padding: 0;
+    margin: 0;
 }
 
 header nav {
@@ -58,18 +60,16 @@ header nav ul li a {
 .headline-content h1 {
     font-size: 48px;
     font-weight: 700;
+    font-style: Bold;
     margin-bottom: 16px;
 }
 .headline-content p {
     font-size: 18px;
-    font-weight: 400;
+    font-weight: 500;
+    font-style: "Medium";
     width: 668px;
     height: 75px;
-    text-overflow: ellipsis;
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-line-clamp: 3; /* Number of lines to show */
-    -webkit-box-orient: vertical;
+
 }
 
 .headline-button {
@@ -134,21 +134,30 @@ header nav ul li a {
 .sound-disable:hover{
     cursor: pointer;
 }
-
-:root{--gap:12px}
+main {
+    background-color: #22282A;
+}
+:root{--gap:16px}
 		*{box-sizing:border-box}
-
+        .carousel-title{
+            color: #FFFFFF;
+            font-size: 16px;
+            font-weight: 700;
+            font-style: bold;
+            margin-top: 20px;
+            margin-left: 40px;
+        }
 		.container-carousel{width:100%;max-width:1280px}
         
        .carousel{
 			--slide-width:234px; /* default */
 			--slide-height:365px;
-			--visible:5;
-			width:1280px; /* fixed per request */
+			width:100%; /* fixed per request */
 			height:var(--slide-height);
 			position:relative;
-			margin:18px auto;
+            margin-left: 32px;
 			--control-size:44px;
+            gap:var(--gap);
 			overflow:hidden;
 			border-radius:8px;
 			background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));
@@ -156,31 +165,94 @@ header nav ul li a {
 		}
 
 		/* Track and slides (static layout only) */
-		.track{display:flex;gap:var(--gap);align-items:center}
-		.slide{flex:0 0 var(--slide-width);width:var(--slide-width);height:var(--slide-height);position:relative}
-		.slide img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+		.track{
+            display:flex;gap:var(--gap);
+            align-items:center
+        }
+		.slide{
+            flex:0 0 var(--slide-width);
+            position:relative
+        }
+		.slide img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            border-radius:8px;
+          
+        }
 
 		/* Overlay slide info (separate class for overlay text container) */
-		.overlay-box{position:absolute;left:8px;right:8px;bottom:8px;padding:8px 10px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75));color:#fff;border-radius:6px;display:flex;justify-content:space-between;align-items:center}
-		.overlay-box .title{font-size:14px;font-weight:700}
-		.overlay-box .rating{font-size:13px;opacity:.95}
+		.overlay-box{
+            position:absolute;
+            left:8px;
+            right:8px;
+            bottom:8px;
+            padding:8px 10px;
+            background:linear-gradient(180deg,transparent,rgba(0,0,0,.75));
+            color:#fff;
+            border-radius:6px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center
+        }
+		.overlay-box .title{
+            font-size:14px;
+            font-weight:700
+        }
+		.overlay-box .rating{
+            font-size:13px;
+            opacity:.95
+        }
 
 		/* Buttons appearance only (non-functional) */
-		.btn{position:absolute;top:50%;transform:translateY(-50%);width:var(--control-size);height:var(--control-size);border-radius:50%;display:grid;place-items:center;border:0;cursor:pointer;z-index:6;font-size:22px}
+		.btn{
+            position:absolute;
+            top:50%;
+            transform:translateY(-50%);
+            width:var(--control-size);
+            height:var(--control-size);
+            border-radius:50%;
+            display:grid;
+            place-items:center;
+            border:0;cursor:pointer;
+            z-index:6;
+            font-size:22px;
+        }
 		.btn.left{left:8px}
 		.btn.right{right:8px}
        
-		.btn-overlay{background:rgba(255,255,255,0.08); color:#fff; position:absolute;top:50%;transform:translateY(-50%);width:var(--control-size);height:var(--control-size);border-radius:50%;display:grid;place-items:center;border:0;cursor:pointer;z-index:6;font-size:22px}
-		.btn-basic{background:rgba(255,255,255,0.08); color:#fff}
+		.btn-overlay{
+            background:rgba(255,255,255,0.08);
+             color:#fff;
+              position:absolute;
+              top:50%;transform:translateY(-50%);
+              width:var(--control-size);height:var(--control-size);
+              border-radius:50%;
+              display:grid;
+              place-items:center;
+              border:0;
+              cursor:pointer;
+              z-index:6;
+              font-size:22px
+            }
+		.btn-basic{
+            background:rgba(255,255,255,0.08);
+             color:#fff
+            }
 
 		/* Specific sizes for the overlay carousel */
-		.carousel.overlay{--slide-width:302px;--slide-height:162px}
+		.carousel.overlay{
+            --slide-width:302px;
+            --slide-height:162px
+        }
           .footer-content{
-        background-color: #111;
-        color: #fff;
-        padding: 40px 20px;
-        display: flex;
-        justify-content: space-between;
+                width: 100%;
+                height: 284px;
+                background-color: #181A1C;
+                color: #fff;
+                padding: 40px 20px;
+                display: flex;
+                justify-content: space-between;
       }
       .content-footer{
         flex: 1 1 200px;
@@ -188,7 +260,13 @@ header nav ul li a {
         align-items: center;
         margin: 20px;
       }
-      
+      .footer-title{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        border-bottom: 2px solid #444;
+      }
       .footer-image{
         width: 50px;
         height: 44px;
@@ -208,17 +286,18 @@ header nav ul li a {
       h4{
         margin-bottom: 15px;
         font-size: 18px;
-        border-bottom: 2px solid #444;
         padding-bottom: 5px;
+      }
+      .arrow{
+        display: none
       }
       [genre-list]{
         display: grid;
         grid-template-columns: repeat(4,1fr);
       }
         [help-list]{
-            display: flex;
-            flex-direction: column;
-            margin-bottom: 100px;
+            display: grid;
+            grid-template-columns: repeat(1,1fr);
         }
       a{
         color: #ccc;
@@ -228,4 +307,151 @@ header nav ul li a {
       }
       a:hover{
         color: #fff;
+      }
+      @media only screen and (max-width: 480px) {
+        header nav{
+            width: 100%;
+            height: 56px;
+        }
+
+        header nav ul{
+            gap: 16px;
+        }
+
+        header nav ul li{
+            font-size: 10px;
+            font-weight: 500;
+            font-style: "Medium";
+        }
+        header nav ul li a{
+            font-size: 12px;
+        }
+        .section-hero{
+            width: 100%;
+            height: 225px;
+            gap :12px;
+        }
+        .section-hero img {
+            width: 100%;
+            height: 100%;
+        }
+        .headline-content{
+            width: 320px;
+            height: 150px;
+            top: 75%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: start;
+            gap: 16px;
+        }
+        .headline-content h1{
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .headline-content p{
+            font-size: 12px;
+            font-weight: 400;
+            width: 320px;
+            height: 32px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+       .button{
+            border-radius: 48px;
+            padding: 6px 12px;
+            margin-top: 10px;
+            margin-left: 5px;
+        }
+        .start{
+            width: 55px;
+            height: 25px;
+            font-size: 12px;
+        } 
+        .info{
+            width: 120px;
+            height: 25px;
+            font-size: 10px;
+        }
+        .age{
+            width: 22px;
+            height: 17px;
+            font-size: 10px;
+        }
+        .sound-disable{
+            width: 24px;
+            height: 25px;
+            margin-top: 12px;
+        }
+        .carousel-title{
+            font-size: 20px;
+            margin-left: 20px;
+        }
+        .carousel{
+            --slide-width:96px; /* default */
+			--slide-height:144x;
+            width: 428px;
+            height: var(--slide-height);
+        }
+        .track{
+           display:flex;
+           gap:var(--gap);
+           align-items:center;
+        }
+        .slide{
+            flex: 0 0 var(--slide-width);
+            width: var(--slide-width);
+            height: var(--slide-height);
+        }
+        .slide img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            border-radius: 4px;
+        } 
+        .btn{
+            width: 32px;
+            height: 32px;
+            font-size: 24px;
+        } 
+        .btn-overlay{
+            width: 32px;
+            height: 32px;
+            font-size: 24px;
+        }
+        .carousel.overlay{
+            --slide-width:309px;
+            --slide-height:151px;
+        }
+        .carousel .basic img{
+            width:var(--slide-width);
+            height:var(--slide-height);
+            object-fit:cover;
+            border-radius: 4px;
+        }
+        
+        .footer-content{
+            width: 100%;
+            height: auto;
+            flex-direction: column;
+            gap: 20px;
+        }
+         .content-footer{
+            justify-content: space-between;
+            margin: 0;
+        }
+        
+        [genre-list]{
+           display: none;
+        }
+        [help-list]{
+            display: none;
+        }
+       
+        .arrow{
+            display: inline;
+        }
       }
