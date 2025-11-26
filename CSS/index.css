@@ -137,7 +137,10 @@ header nav ul li a {
 main {
     background-color: #22282A;
 }
-:root{--gap:16px}
+:root{
+   
+    --gap:16px;
+}
 		*{box-sizing:border-box}
         .carousel-title{
             color: #FFFFFF;
@@ -145,14 +148,14 @@ main {
             font-weight: 700;
             font-style: bold;
             margin-top: 20px;
+            margin-bottom: 20px;
             margin-left: 40px;
         }
 		.container-carousel{width:100%;max-width:1280px}
         
        .carousel{
-			--slide-width:234px; /* default */
-			--slide-height:365px;
-			width:100%; /* fixed per request */
+            --slide-width:234px;
+	        --slide-height:365px;
 			height:var(--slide-height);
 			position:relative;
             margin-left: 32px;
@@ -204,7 +207,7 @@ main {
             opacity:.95
         }
 
-		/* Buttons appearance only (non-functional) */
+		/* Buttons */
 		.btn{
             position:absolute;
             top:50%;
@@ -386,6 +389,9 @@ main {
             height: 25px;
             margin-top: 12px;
         }
+        :root{
+            --gap :8px;
+        }
         .carousel-title{
             font-size: 20px;
             margin-left: 20px;
@@ -395,17 +401,19 @@ main {
 			--slide-height:144x;
             width: 428px;
             height: var(--slide-height);
+            margin-left: 16px;
         }
         .track{
            display:flex;
            gap:var(--gap);
            align-items:center;
+           
         }
         .slide{
-            flex: 0 0 var(--slide-width);
-            width: var(--slide-width);
-            height: var(--slide-height);
+            flex:0 0 var(--slide-width);
+            position:relative
         }
+       
         .slide img{
             width:100%;
             height:100%;
@@ -425,12 +433,6 @@ main {
         .carousel.overlay{
             --slide-width:309px;
             --slide-height:151px;
-        }
-        .carousel .basic img{
-            width:var(--slide-width);
-            height:var(--slide-height);
-            object-fit:cover;
-            border-radius: 4px;
         }
         
         .footer-content{
@@ -454,4 +456,4 @@ main {
         .arrow{
             display: inline;
         }
-      }
+    }
